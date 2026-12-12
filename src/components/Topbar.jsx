@@ -1,0 +1,3 @@
+import React from 'react';
+import { Bell, Sun, Moon, Search } from 'lucide-react';
+export default function Topbar({ dark, setDark }) { return <header className="topbar"><div className="crumb">Workspace <span>/</span> <b>Social media studio</b></div><div className="top-actions"><div className="search"><Search size={16} /><input placeholder="Search anything..." /></div><button className="icon-btn" aria-label="Notifications"><Bell size={18} /><i /></button><button className="icon-btn theme-btn" onClick={() => setDark(!dark)} aria-label="Toggle theme">{dark ? <Sun size={18} /> : <Moon size={18} />}</button><div className="top-avatar">HA</div></div></header> }
